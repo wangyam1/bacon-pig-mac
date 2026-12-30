@@ -1,0 +1,21 @@
+# Swift / Xcode build artifacts
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Packaged binaries & installers
+dist/
+
+# Upstream third-party artwork/audio (fetched locally via Scripts/prepare_assets.py)
+Resources/assets/
+Resources/AppIcon.iconset/
+Resources/AppIcon.icns
+Resources/menubar_icon.png
+_upstream/
+
+# macOS & Python metadata
+.DS_Store
+__pycache__/
+*.pyc
